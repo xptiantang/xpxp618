@@ -13,7 +13,7 @@ Method 3:
 Bookmark the official XP Tiantang URL update page (https://github.com/xptiantang/xpxp618)
 
 For business cooperation, please contact via Telegram:
-https://t.me/hlgf6
+t.me/huangguoqing1
 
 FAQ:
 Can't open the website?
