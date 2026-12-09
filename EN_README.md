@@ -1,6 +1,6 @@
 XP Tiantang Official Email: xptiantang@gmail.com
 Latest Official URLs
-XP Tiantang Latest Domestic URL: https://xpxpd10.com | XP Tiantang Permanent Overseas Domain: https://xpxp618.com/
+XP Tiantang Latest Domestic URL: https://xpxpe1.com | XP Tiantang Permanent Overseas Domain: https://xpxp618.com/
 
 How to find your way back if you lose contact 👇:
 Method 1:
@@ -13,7 +13,7 @@ Method 3:
 Bookmark the official XP Tiantang URL update page (https://github.com/xptiantang/xpxp618)
 
 For business cooperation, please contact via Telegram:
-t.me/huangguoqing1
+(https://t.me/aze115)
 
 FAQ:
 Can't open the website?
